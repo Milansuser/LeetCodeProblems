@@ -37,4 +37,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/Milansuser/LeetCodeProblems/tree/master/0203-remove-linked-list-elements) |
+## Array
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Milansuser/LeetCodeProblems/tree/master/1929-concatenation-of-array) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Milansuser/LeetCodeProblems/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
