@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Milansuser/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Milansuser/LeetCodeProblems/tree/master/0202-happy-number) |
 ## Linked List
 |  |
 | ------- |
@@ -32,10 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Milansuser/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Milansuser/LeetCodeProblems/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Milansuser/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Milansuser/LeetCodeProblems/tree/master/0202-happy-number) |
 ## Recursion
 |  |
 | ------- |
@@ -48,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Milansuser/LeetCodeProblems/tree/master/1929-concatenation-of-array) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Milansuser/LeetCodeProblems/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
